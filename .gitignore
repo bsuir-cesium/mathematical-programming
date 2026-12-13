@@ -1,0 +1,11 @@
+.DS_Store
+materials/
+.work/
+.venv/
+outputs/
+__pycache__/
+.env*
+~$*
+*.bak
+*.tmp
+*.ndjson
